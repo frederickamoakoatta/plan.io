@@ -1,0 +1,38 @@
+<div class="w-full h-full flex flex-col justify-center items-center gap-8 bg-gray-50 px-32">
+  <div class="flex flex-col gap-2 items-center">
+    <img ngSrc="assets/images/logo.svg" alt="Plan IO logo" width="40" height="40"/>
+    <h6 class="text-2xl text-gray-700">Login to Plan.io</h6>
+  </div>
+
+  <button z-button routerLink="/dashboard" class="w-full flex flex-row gap-4 py-4">
+    <img ngSrc="assets/images/google-icon.svg" alt="google icon" width="15" height="15"/>
+   <span>Continue with Google</span>
+  </button>
+
+  <div class="w-full flex flex-row justify-center items-center gap-2">
+    <div class="w-1/2 h-px bg-gray-300"></div>
+    <span>Or</span>
+    <div class="w-1/2 h-px bg-gray-300"></div>
+  </div>
+
+  <div class="w-full flex flex-col gap-4">
+    <div class="w-full flex flex-col gap-2">
+      <label class="text-gray-600">Email</label>
+      <input z-input type="email" placeholder="Email" class=""/>
+    </div>
+
+    <div class="w-full flex flex-col gap-2">
+      <label class="text-gray-600">Password</label>
+      <input z-input type="password" placeholder="Password" class=""/>
+    </div>
+  </div>
+
+  <button z-button disabled class="w-full flex flex-row gap-4 py-4 cursor-pointer disabled:bg-gray-400 disabled:cursor-not-allowed">
+    <span>Continue with Email</span>
+  </button>
+
+  <a class="underline text-gray-400 cursor-pointer">Forgot your password?</a>
+
+  <span>Do you have an account? <a class="underline text-gray-400 cursor-pointer ml-1">Create an account</a></span>
+
+</div>
